@@ -1,0 +1,101 @@
+% ==== bab/bab4.tex ====
+\section{Arsitektur Informasi dan User Flow}
+
+\subsection*{Capaian Pembelajaran}
+Setelah mempelajari bab ini, mahasiswa mampu:
+\begin{itemize}[leftmargin=*]
+  \item Menjelaskan konsep dasar arsitektur informasi dalam desain UX.
+  \item Membuat struktur navigasi dan site map berdasarkan kebutuhan pengguna.
+  \item Menggambarkan user journey dan user flow secara sistematis.
+  \item Menginterpretasikan struktur informasi dari studi kasus aplikasi nyata.
+\end{itemize}
+
+\subsection{Apa Itu Arsitektur Informasi (IA)?}
+Arsitektur Informasi (Information Architecture/IA) adalah fondasi penting dalam perancangan pengalaman pengguna. Setelah memahami kebutuhan pengguna melalui riset, desainer perlu menentukan bagaimana informasi dan fitur disusun agar mudah dicari, dipahami, dan diakses oleh pengguna.
+
+IA mencakup proses menyusun konten, mengelompokkan fitur, dan menetapkan sistem navigasi. Tujuannya adalah agar pengguna dapat menemukan informasi yang dibutuhkan dengan cepat dan tanpa kebingungan. IA sering digambarkan sebagai kerangka logis dari sebuah sistem digital, layaknya denah bangunan dalam konstruksi fisik.
+
+\begin{tcolorbox}[colback=blue!5!white, colframe=blue!80!black, title=Analogi IA]
+Bayangkan sebuah perpustakaan tanpa label rak atau denah lantai. Buku-buku tersebar tanpa urutan. Inilah pengalaman pengguna jika produk digital tidak memiliki arsitektur informasi yang jelas.
+\end{tcolorbox}
+
+\subsection{Navigasi dan Labeling}
+Navigasi adalah sarana utama bagi pengguna untuk menjelajahi isi sistem. Navigasi yang buruk dapat membuat pengguna frustrasi dan meninggalkan aplikasi. Ada tiga tipe navigasi utama yang perlu dipahami:
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Global Navigation:} Menu utama yang konsisten muncul di seluruh halaman.
+  \item \textbf{Local Navigation:} Navigasi di dalam sebuah bagian atau kategori tertentu.
+  \item \textbf{Contextual Navigation:} Navigasi kontekstual yang muncul terkait dengan konten tertentu.
+\end{itemize}
+
+Labeling adalah proses penamaan elemen navigasi. Label yang baik harus:\\
+\begin{itemize}[leftmargin=*]
+  \item Menggunakan bahasa yang familiar bagi pengguna
+  \item Ringkas, jelas, dan konsisten
+  \item Menghindari jargon teknis
+\end{itemize}
+
+Sebagai contoh, gunakan kata “Riwayat Transaksi” daripada “Log Aktivitas Finansial” jika aplikasi ditujukan untuk pengguna umum.
+
+\subsection{Pembuatan Site Map}
+\textbf{Site map} adalah representasi grafis dari struktur halaman-halaman dalam sebuah aplikasi. Ini digunakan untuk merencanakan alur navigasi dan hubungan antar halaman.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{gambar/site-map.png}
+    \caption{Contoh Site Map untuk Aplikasi }
+\end{figure}
+
+Membuat site map dapat dimulai dengan langkah-langkah berikut:
+\begin{enumerate}[leftmargin=*]
+  \item Identifikasi semua konten dan fitur utama.
+  \item Kelompokkan halaman berdasarkan fungsi.
+  \item Buat hierarki dari halaman umum (misalnya Home) ke halaman detail (misalnya Detail Produk).
+\end{enumerate}
+
+Site map sangat berguna dalam perencanaan navigasi serta dalam diskusi dengan tim lintas fungsi seperti developer dan pemilik produk.
+
+\subsection{User Journey Map dan User Flow}
+\textbf{User Journey Map} adalah representasi naratif visual yang menggambarkan perjalanan pengguna ketika berinteraksi dengan sistem, dari awal hingga mencapai tujuan. Journey map mencakup tahapan, aktivitas, emosi, dan hambatan yang dirasakan pengguna.
+
+Sebaliknya, \textbf{User Flow} berfokus pada alur teknis dari layar ke layar yang dilalui oleh pengguna. Ini sangat penting untuk merancang antarmuka dan memahami langkah-langkah yang harus ditempuh pengguna untuk menyelesaikan tugas tertentu.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{gambar/user-flow.png}
+    \caption{Contoh User Flow untuk Fitur Checkout}
+\end{figure}
+
+Journey map menjawab pertanyaan seperti “apa yang dipikirkan, dirasakan, dan dilakukan pengguna?” Sedangkan user flow menjawab “dari mana pengguna datang dan ke mana mereka pergi di dalam sistem?” Keduanya digunakan bersama untuk merancang pengalaman pengguna yang utuh dan efisien.
+
+\subsection{Studi Kasus: Aplikasi Kesehatan Digital}
+Sebuah aplikasi konsultasi dokter online menghadapi masalah konversi pengguna yang rendah. Melalui riset, diketahui bahwa pengguna bingung dengan struktur menu dan proses pemesanan yang membingungkan.
+
+Tim UX melakukan audit IA dan menemukan struktur navigasi yang terlalu dalam. Site map kemudian direvisi menjadi struktur yang lebih datar:
+\begin{quote}
+\texttt{Home → Cari Dokter → Filter Spesialis → Jadwal → Konsultasi}
+\end{quote}
+
+Selanjutnya, user flow disusun untuk memastikan proses pemesanan maksimal 4 langkah. Tombol CTA diperjelas, dan halaman ditata ulang agar fokus pada satu aksi per layar. Pengujian setelah perubahan menunjukkan peningkatan keberhasilan tugas pengguna dari 60\% menjadi 92\%.
+
+\subsection{Praktikum}
+\textbf{Praktikum Individu:}
+\begin{itemize}[leftmargin=*]
+  \item Pilih satu aplikasi digital yang kamu gunakan setiap minggu.
+  \item Gambar site map aplikasi tersebut dengan menelusuri menu dan fitur.
+  \item Buat user flow dari satu aktivitas spesifik, seperti memesan tiket atau membayar tagihan.
+\end{itemize}
+
+\textbf{Praktikum Kelompok:}
+Gunakan persona dari bab sebelumnya. Buat journey map berdasarkan skenario yang relevan (misalnya: pengguna baru mencoba fitur konsultasi). Diskusikan hasilnya dan presentasikan logika alur kepada kelas.
+
+\subsection{Evaluasi}
+\begin{itemize}[leftmargin=*]
+  \item Ketepatan struktur site map dan keterbacaan (30\%)
+  \item User flow yang runtut dan mencerminkan skenario nyata (40\%)
+  \item Partisipasi dan argumentasi dalam diskusi journey map (30\%)
+\end{itemize}
+
+\subsection{Refleksi Akhir}
+Desain UX yang hebat tidak hanya menarik secara visual, tetapi juga terstruktur dengan baik. Arsitektur informasi membantu memastikan pengguna tidak tersesat, frustrasi, atau kebingungan. Dengan memahami site map, user journey, dan user flow, mahasiswa dipersiapkan menjadi desainer yang mampu membangun sistem yang intuitif dan efektif, bukan hanya indah dipandang.
+
+\newpage

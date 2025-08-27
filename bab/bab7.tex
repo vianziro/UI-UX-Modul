@@ -1,0 +1,120 @@
+% ==== bab/bab7.tex ====
+\section{Evaluasi dan Pengujian UX}
+
+\subsection*{Capaian Pembelajaran}
+Setelah mempelajari bab ini, mahasiswa mampu:
+\begin{itemize}[leftmargin=*]
+  \item Menjelaskan tujuan dan metode evaluasi UX.
+  \item Melakukan usability testing dan A/B testing pada prototype digital.
+  \item Menggunakan tools pengujian UX populer untuk mengumpulkan dan menganalisis data.
+  \item Menarik insight dari hasil pengujian untuk iterasi desain.
+\end{itemize}
+
+\subsection{Mengapa Evaluasi UX Itu Penting?}
+Desain bukanlah proses sekali jadi. Meskipun kita sudah melakukan riset, membuat wireframe, dan membangun prototipe, kita tidak bisa mengklaim bahwa desain tersebut berhasil sebelum diuji oleh pengguna nyata.
+
+\textbf{Evaluasi UX} membantu kita menjawab pertanyaan-pertanyaan penting:
+\begin{itemize}[leftmargin=*]
+  \item Apakah pengguna dapat menyelesaikan tugas dengan mudah?
+  \item Apakah mereka memahami fungsi dari setiap elemen?
+  \item Apakah desain kita menimbulkan frustrasi atau kebingungan?
+\end{itemize}
+
+Evaluasi juga membuka ruang untuk \textit{iterasi} — proses memperbaiki desain berdasarkan umpan balik nyata, bukan asumsi.
+
+\subsection{Jenis-Jenis Evaluasi UX}
+\paragraph{Formative Evaluation} dilakukan di tahap awal, biasanya dengan prototipe. Tujuannya adalah memperbaiki desain sebelum dikembangkan lebih jauh.
+\paragraph{Summative Evaluation} dilakukan di tahap akhir, untuk mengukur efektivitas dan efisiensi produk secara keseluruhan.
+
+\begin{table}[h]
+\centering
+\caption{Perbandingan Metode Evaluasi UX}
+\begin{tabular}{|p{3.5cm}|p{6cm}|p{6cm}|}
+\hline
+\textbf{Metode} & \textbf{Kelebihan} & \textbf{Kapan Digunakan} \\
+\hline
+Usability Testing & Mendalam, observasi langsung perilaku pengguna & Saat ingin mengetahui hambatan nyata pengguna \\
+\hline
+A/B Testing & Mengukur performa dua versi desain & Saat memilih antara dua opsi desain secara kuantitatif \\
+\hline
+Heuristic Evaluation & Cepat, dilakukan oleh pakar UX & Untuk mengaudit desain sebelum pengujian pengguna \\
+\hline
+Survei & Murah dan cepat dijalankan & Setelah pengguna mencoba produk, untuk mendapat impresi umum \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Usability Testing: Mengamati Pengguna secara Langsung}
+\textbf{Usability testing} adalah metode inti dalam evaluasi UX. Kita meminta pengguna untuk menyelesaikan tugas tertentu di dalam prototipe atau produk, sambil kita amati:
+\begin{itemize}[leftmargin=*]
+  \item Di mana mereka berhenti?
+  \item Apakah mereka kebingungan?
+  \item Apakah ada fitur yang tidak ditemukan?
+\end{itemize}
+
+Pengujian bisa dilakukan langsung (di laboratorium atau ruang kelas) maupun jarak jauh (menggunakan Zoom, Google Meet, dsb.). Hasil pengujian ini biasanya dicatat dalam bentuk video, catatan observasi, dan kutipan pengguna.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{gambar/usability-session.png}
+\caption{Simulasi sesi usability testing pada prototype digital.}
+\end{figure}
+
+\subsection{A/B Testing dan Heuristic Evaluation}
+\paragraph{A/B Testing} digunakan ketika kita ingin membandingkan dua variasi desain: mana yang lebih efektif, cepat, atau memuaskan. Misalnya, dua warna tombol "Beli Sekarang" diuji pada 100 pengguna untuk melihat mana yang memiliki klik lebih tinggi.
+\newpage
+\paragraph{Heuristic Evaluation} dilakukan tanpa melibatkan pengguna. Seorang pakar UX meninjau desain berdasarkan 10 prinsip heuristik Nielsen, seperti: visibilitas status sistem, kontrol pengguna, dan konsistensi.
+
+\subsection{Tools untuk Evaluasi UX}
+Beberapa tools populer yang bisa digunakan mahasiswa:
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Maze:} Menggabungkan prototyping (Figma) dengan pengujian dan survei.
+  \item \textbf{Lookback.io:} Merekam sesi testing secara langsung dan menganalisis perilaku pengguna.
+  \item \textbf{Google Forms / Typeform:} Untuk survei impresi pasca penggunaan prototipe.
+  \item \textbf{Hotjar (untuk produk live):} Menyediakan heatmap dan rekaman interaksi.
+\end{itemize}
+
+\subsection{Studi Kasus: Menguji Aplikasi Pendaftaran Online}
+Sebuah tim mahasiswa mengembangkan prototipe aplikasi pendaftaran mahasiswa baru. Mereka melakukan usability testing terhadap 5 responden dan menemukan:
+\begin{itemize}[leftmargin=*]
+  \item 3 dari 5 pengguna tidak menemukan halaman "Upload Dokumen"
+  \item Label “Jurusan” membingungkan karena mirip dengan “Fakultas”
+  \item Tidak ada indikator loading setelah tombol "Kirim"
+\end{itemize}
+
+Rekomendasi hasil pengujian:
+\begin{itemize}[leftmargin=*]
+  \item Ubah label menjadi lebih jelas: “Pilih Program Studi”
+  \item Tambahkan notifikasi visual setelah pengiriman
+  \item Letakkan tombol "Upload" di posisi lebih menonjol
+\end{itemize}
+
+\subsection{Praktikum}
+\textbf{Tugas Individu:}
+\begin{enumerate}[leftmargin=*]
+  \item Buat skenario usability testing dari prototype yang sudah kamu buat.
+  \item Temukan 1–2 responden untuk menguji dan observasi mereka.
+  \item Catat waktu penyelesaian tugas, kesalahan, dan komentar pengguna.
+  \item Buat laporan singkat (1 halaman) berisi insight dan saran perbaikan.
+\end{enumerate}
+\newpage
+\textbf{Tugas Kelompok:}
+\begin{enumerate}[leftmargin=*]
+  \item Pilih dua versi desain (misalnya layout halaman utama).
+  \item Lakukan A/B Testing ke minimal 10 pengguna.
+  \item Kumpulkan data klik, waktu interaksi, dan preferensi.
+  \item Buat infografis hasil analisis.
+\end{enumerate}
+
+\subsection{Rubrik Penilaian}
+\begin{itemize}[leftmargin=*]
+  \item Kedalaman skenario pengujian (20\%)
+  \item Kualitas data observasi \& dokumentasi (30\%)
+  \item Rekomendasi dan insight (30\%)
+  \item Presentasi visual dan argumentasi (20\%)
+\end{itemize}
+
+\subsection{Refleksi Akhir}
+Evaluasi adalah jiwa dari desain UX yang iteratif. Dari satu pengujian kecil, desainer bisa menyelamatkan ribuan pengguna dari frustrasi. Dengan menguji, mengamati, dan memperbaiki, kita menjadikan produk lebih manusiawi — dan itulah inti dari UX.
+
+\newpage

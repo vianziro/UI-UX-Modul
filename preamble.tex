@@ -1,0 +1,61 @@
+% ==== preamble.tex (refactored) ====
+\documentclass[12pt,a4paper]{article}
+
+% ===== Package Setup =====
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english, indonesian]{babel}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{color,xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{caption}
+\usepackage{qrcode}
+\usepackage{microtype}
+\usepackage{fontawesome5}
+
+
+% ===== Font Settings (Optional for XeLaTeX/LuaLaTeX) =====
+% \usepackage{fontspec}
+% \setmainfont{Inter} % or Poppins, Lato, etc.
+
+% ===== Page Layout =====
+\geometry{margin=2.5cm}
+
+% ===== Paragraph Settings =====
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+% ===== Header/Footer =====
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Buku Ajar UX Design}
+\lhead{Teknologi Rekayasa Perangkat Lunak}
+\cfoot{\thepage}
+
+% ===== Hyperlink Setup =====
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  pdftitle={Buku Ajar UX Design},
+  pdfauthor={Sepyan P. Kristanto}
+}
+
+% ===== Colors =====
+\definecolor{UXBlue}{HTML}{0077CC}
+\definecolor{UXGrey}{HTML}{4D4D4D}
+
+% ===== Heading Styles =====
+\titleformat{\section}{\Large\bfseries\color{UXBlue}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{UXGrey}}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{black}}{\thesubsubsection}{1em}{}
+
+% ==== layout/style.sty ====
+% Dapat dikosongkan jika style sudah diatur di preamble.tex atau digunakan untuk modular tambahan

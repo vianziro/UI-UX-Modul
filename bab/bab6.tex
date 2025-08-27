@@ -1,0 +1,132 @@
+% ==== bab/bab6.tex (final) ====
+\section{Prinsip dan Elemen UI untuk UX}
+
+\subsection*{Capaian Pembelajaran}
+Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
+\begin{itemize}[leftmargin=*]
+  \item Memahami keterkaitan antara desain antarmuka pengguna (UI) dan pengalaman pengguna (UX);
+  \item Mengidentifikasi prinsip-prinsip desain visual yang mendukung pengalaman pengguna yang positif;
+  \item Menjelaskan elemen-elemen visual seperti warna, tipografi, ikonografi, dan tata letak dengan konteks praktis;
+  \item Menerapkan prinsip desain konsistensi, hirarki visual, dan aksesibilitas dalam proyek UX;
+  \item Membandingkan kualitas UI dari berbagai aplikasi melalui studi kasus dan praktikum.
+\end{itemize}
+
+\subsection{Antarmuka: Titik Temu antara Manusia dan Sistem}
+Desain antarmuka pengguna (User Interface, UI) adalah titik awal interaksi manusia dengan sistem digital. UI merupakan "wajah" dari aplikasi, yang bisa menjadi pembuka jalan bagi pengalaman menyenangkan atau malah penghalang bagi pencapaian tujuan.
+
+Sebagai ilustrasi, bayangkan dua aplikasi pemesanan tiket. Yang pertama menyajikan langkah-langkah dengan jelas, ikon intuitif, dan tombol besar yang mudah dijangkau. Yang kedua tampak "modern" tapi membuat pengguna kebingungan mencari menu, menggunakan istilah yang asing, dan tidak memberikan konfirmasi tindakan. Meskipun fungsionalitas keduanya sama, pengalaman pengguna bisa berbeda jauh.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{gambar/ui-good-bad.png}
+\caption{Perbandingan antara UI yang mendukung UX (kiri) dan UI yang membingungkan (kanan).}
+\end{figure}
+
+\subsection{Mengapa Prinsip UI Penting dalam UX?}
+Prinsip desain UI adalah pilar utama untuk menciptakan pengalaman yang dapat dipahami, dapat ditebak, dan nyaman digunakan. UI menjadi instrumen untuk menyampaikan arsitektur informasi, navigasi, serta nilai-nilai produk.
+
+\begin{table}[h]
+\centering
+\caption{Prinsip UI dan Dampaknya terhadap UX}
+\begin{tabular}{|p{4cm}|p{10cm}|}
+\hline
+\textbf{Prinsip} & \textbf{Dampak Positif pada UX} \\
+\hline
+Hierarki Visual & Membantu pengguna fokus pada informasi penting terlebih dahulu \\
+\hline
+Konsistensi & Mengurangi beban belajar dan menciptakan kepercayaan \\
+\hline
+Feedback & Menjamin pengguna bahwa tindakannya dikenali sistem \\
+\hline
+Affordance & Menghindari ambiguitas; pengguna tahu cara menggunakan elemen \\
+\hline
+Simplicity & Menghilangkan gangguan dan membuat antarmuka efisien \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Elemen Desain Visual: Warna, Tipografi, Spasi, dan Ikonografi}
+Elemen visual dalam UI bertindak sebagai bahasa visual. Mereka menyampaikan fungsi, status, dan emosi bahkan sebelum pengguna membaca teks atau mengetuk sesuatu.
+
+\paragraph{Warna} digunakan untuk menarik perhatian, menunjukkan status, dan membangun identitas merek. Skema warna juga berperan dalam aksesibilitas dan psikologi pengguna.
+
+\paragraph{Tipografi} mencerminkan nada dan profesionalisme. Huruf serif mungkin memberi kesan resmi, sedangkan sans-serif seperti Inter lebih modern dan mudah dibaca.
+
+\paragraph{Spasi (White Space)} membantu menciptakan struktur dan mengarahkan perhatian. Desain yang terlalu padat membuat pengguna kewalahan.
+
+\paragraph{Ikonografi} harus digunakan dengan konsisten dan dapat dimengerti secara universal. Ikon perlu diberi label untuk menghindari interpretasi salah.
+
+\subsection{Desain Responsif dan Mobile-First}
+Tantangan dalam UI modern adalah membuat desain yang fleksibel untuk berbagai perangkat. Pendekatan mobile-first memastikan desain tetap berguna dan efisien dalam keterbatasan ruang layar kecil.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{gambar/responsive-ui.png}
+\caption{Contoh UI responsif pada berbagai perangkat.}
+\end{figure}
+
+\subsection{Aksesibilitas: Desain yang Inklusif}
+Desain yang inklusif tidak hanya memperhatikan pengguna biasa, tetapi juga mereka yang memiliki hambatan visual, kognitif, atau motorik. Aksesibilitas bukan opsi — ia adalah bagian dari etika profesional desainer UX.
+
+\begin{table}[h]
+\centering
+\caption{Contoh Prinsip Aksesibilitas dan Implementasinya}
+\begin{tabular}{|p{4cm}|p{10cm}|}
+\hline
+\textbf{Prinsip Aksesibilitas} & \textbf{Contoh Implementasi} \\
+\hline
+Kontras Warna & Teks putih di atas latar biru gelap \\
+\hline
+Navigasi Keyboard & Semua elemen dapat diakses dengan tab dan enter \\
+\hline
+Alt Text & Setiap gambar memiliki deskripsi untuk screen reader \\
+\hline
+Ukuran Elemen Interaktif & Tombol besar, mudah dijangkau, tidak berdekatan terlalu rapat \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Studi Kasus: Desain Ulang Aplikasi Edukasi}
+Sebuah startup edukasi digital menerima banyak keluhan pengguna: tombol terlalu kecil, teks sulit dibaca, dan pengguna sering tersesat. Tim desain melakukan audit visual dan menemukan:
+\begin{itemize}[leftmargin=*]
+  \item Warna utama terlalu pucat dan tidak kontras;
+  \item Layout membingungkan dengan navigasi yang berubah-ubah;
+  \item Tidak ada konsistensi ukuran dan fungsi tombol.
+\end{itemize}
+Solusinya:
+\begin{itemize}[leftmargin=*]
+  \item Menerapkan sistem grid dan hierarki visual;
+  \item Mengadopsi satu palet warna dengan tingkat kontras sesuai WCAG;
+  \item Membuat panduan desain internal agar konsistensi terjaga.
+\end{itemize}
+Hasilnya, interaksi pengguna meningkat, dan durasi sesi belajar bertambah rata-rata 40\%.
+
+\subsection{Praktikum}
+\textbf{Tugas Individu:}
+\begin{enumerate}[leftmargin=*]
+  \item Buat satu halaman antarmuka (misalnya halaman login, checkout, atau form pendaftaran) menggunakan prinsip UI/UX.
+  \item Gunakan Figma atau tools serupa untuk membuat desain tersebut.
+  \item Uji kontras warna dengan plugin atau alat bantu aksesibilitas.
+  \item Evaluasi keterbacaan, spasi, dan visual hierarchy.
+\end{enumerate}
+
+\textbf{Tugas Kelompok:}
+\begin{enumerate}[leftmargin=*]
+  \item Pilih dua aplikasi digital populer.
+  \item Lakukan analisis UI dari sisi prinsip desain, elemen visual, dan aksesibilitas.
+  \item Buat dokumen analisis perbandingan dengan tangkapan layar dan anotasi.
+  \item Presentasikan hasil analisis di kelas dengan diskusi terbuka.
+\end{enumerate}
+
+\textbf{Rubrik Penilaian (Simplifikasi):}
+\begin{itemize}[leftmargin=*]
+  \item Penerapan prinsip desain (30\%)
+  \item Kejelasan elemen visual (20\%)
+  \item Aksesibilitas dan responsivitas (20\%)
+  \item Dokumentasi dan presentasi (30\%)
+\end{itemize}
+
+\subsection{Refleksi Akhir}
+Desain UI bukan hanya soal estetika, tetapi juga tanggung jawab sosial: menjadikan teknologi dapat diakses semua orang. Kepekaan visual, prinsip desain yang kuat, dan empati adalah kunci menciptakan UI yang memperkuat pengalaman pengguna.
+
+\newpage
